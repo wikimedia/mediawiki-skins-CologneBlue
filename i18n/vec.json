@@ -9,8 +9,8 @@
 		]
 	},
 	"skinname-cologneblue": "Cologne Blue",
-	"cologneblue.css": "/* All CSS here will be loaded for users of the Cologne Blue skin */",
-	"cologneblue.js": "/* All JavaScript here will be loaded for users of the Cologne Blue skin */",
+	"cologneblue.css": "/* Tuto el CSS cua el vien cargà par łe utense de l’aspeto Cologne Blue */",
+	"cologneblue.js": "/* Tuto el JavaScript cua el vien cargà par łe utense de l’aspeto Cologne Blue */",
 	"cologneblue-desc": "Tema pejero co formatasion minima",
 	"qbfind": "Cata fora",
 	"qbbrowse": "Sfoja",
